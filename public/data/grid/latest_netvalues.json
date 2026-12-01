@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "159920": {
-    "netValue": 1.3375
+    "netValue": 1.344
   },
   "159938": {
-    "netValue": 0.6283
+    "netValue": 0.6255
   },
   "512880": {
-    "netValue": 1.0024
+    "netValue": 0.9862
   },
   "512980": {
-    "netValue": 0.7497
+    "netValue": 0.75
   },
   "513050": {
-    "netValue": 0.8566
+    "netValue": 0.9033
   },
   "513180": {
-    "netValue": 0.4567
+    "netValue": 0.4508
   },
   "513500": {
-    "netValue": 2.2787
+    "netValue": 2.3295
   },
   "513520": {
-    "netValue": 1.9267
+    "netValue": 1.9666
   },
   "515180": {
-    "netValue": 1.3588
+    "netValue": 1.3615
   }
 }

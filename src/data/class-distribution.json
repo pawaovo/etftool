@@ -36039,13 +36039,39 @@
     "compDate": 1795708800000,
     "distribution": {
       "GOLD": 0,
-      "CHINA_STOCK": 0.4546,
+      "CHINA_STOCK": 0.4541,
+      "OIL": 0,
+      "CHINA_BOND": 0.1335,
+      "OVERSEA_STOCK_MATURE": 0.0298,
+      "OVERSEA_BOND": 0.0511,
+      "OVERSEA_STOCK_EMERGING": 0.0951,
+      "CASH": 0.2364
+    }
+  },
+  {
+    "compDate": 1795968000000,
+    "distribution": {
+      "GOLD": 0,
+      "CHINA_STOCK": 0.4556,
       "OIL": 0,
       "CHINA_BOND": 0.1336,
       "OVERSEA_STOCK_MATURE": 0.0296,
-      "OVERSEA_BOND": 0.0514,
-      "OVERSEA_STOCK_EMERGING": 0.0936,
-      "CASH": 0.2372
+      "OVERSEA_BOND": 0.0508,
+      "OVERSEA_STOCK_EMERGING": 0.0953,
+      "CASH": 0.2351
+    }
+  },
+  {
+    "compDate": 1796054400000,
+    "distribution": {
+      "GOLD": 0,
+      "CHINA_STOCK": 0.4555,
+      "OIL": 0,
+      "CHINA_BOND": 0.1336,
+      "OVERSEA_STOCK_MATURE": 0.0296,
+      "OVERSEA_BOND": 0.0508,
+      "OVERSEA_STOCK_EMERGING": 0.0953,
+      "CASH": 0.2352
     }
   }
 ]
