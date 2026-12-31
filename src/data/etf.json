@@ -10,8 +10,8 @@
       "classCode": "CHINA_STOCK",
       "unit": 74,
       "profitRate": null,
-      "accProfitRate": 0.4577,
-      "percent": 0.4643,
+      "accProfitRate": 0.4625,
+      "percent": 0.4655,
       "isCash": false,
       "compList": [
         {
@@ -23,8 +23,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.9770",
-            "navDate": "2026-12-29",
+            "nav": "0.9880",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -35,16 +35,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 4,
-          "nav": 0.977,
-          "navDate": 1798473600000,
-          "dailyReturn": 0,
+          "nav": 0.988,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0113,
           "planUnit": 10,
           "strategyType": "LONG",
           "unitValue": 0.5829,
-          "percent": 0.0602,
+          "percent": 0.0607,
           "isCash": false,
-          "accProfit": 0.6246,
-          "varietyAccProfit": 0.6246
+          "accProfit": 0.634,
+          "varietyAccProfit": 0.634
         },
         {
           "fund": {
@@ -55,8 +55,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.6770",
-            "navDate": "2026-12-29",
+            "nav": "1.6880",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -67,16 +67,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 23,
-          "nav": 1.677,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0036,
+          "nav": 1.688,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0066,
           "planUnit": 7,
           "strategyType": "LONG",
           "unitValue": 1.1713,
-          "percent": 0.0476,
+          "percent": 0.0478,
           "isCash": false,
-          "accProfit": 0.4317,
-          "varietyAccProfit": 0.4317
+          "accProfit": 0.4411,
+          "varietyAccProfit": 0.4411
         },
         {
           "fund": {
@@ -87,8 +87,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.0091",
-            "navDate": "2026-12-29",
+            "nav": "1.0169",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -99,16 +99,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 199,
-          "nav": 1.0091,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0021,
+          "nav": 1.0169,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0077,
           "planUnit": 5,
           "strategyType": "LONG",
           "unitValue": 1.0851,
-          "percent": 0.0354,
+          "percent": 0.0356,
           "isCash": false,
-          "accProfit": -0.0701,
-          "varietyAccProfit": -0.0701
+          "accProfit": -0.0629,
+          "varietyAccProfit": -0.0629
         },
         {
           "fund": {
@@ -119,8 +119,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.7761",
-            "navDate": "2026-12-29",
+            "nav": "0.7798",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "投顾策略单只基金所有客户持有份额总和，不得超过该基金总份额20%，指数基金不得超过30%。该品种即将达到该限制，因此暂时不支持自主买入。"
@@ -131,16 +131,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 10,
-          "nav": 0.7761,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
+          "nav": 0.7798,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0048,
           "planUnit": 7,
           "strategyType": "LONG",
           "unitValue": 0.8433,
           "percent": 0.0332,
           "isCash": false,
-          "accProfit": 0.1759,
-          "varietyAccProfit": 0.1759
+          "accProfit": 0.179,
+          "varietyAccProfit": 0.179
         },
         {
           "fund": {
@@ -151,8 +151,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1390",
-            "navDate": "2026-12-29",
+            "nav": "1.1510",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -163,16 +163,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 121,
-          "nav": 1.139,
-          "navDate": 1798473600000,
-          "dailyReturn": -0.0004,
+          "nav": 1.151,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0105,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 1.0695,
-          "percent": 0.0327,
+          "percent": 0.0329,
           "isCash": false,
-          "accProfit": 0.065,
-          "varietyAccProfit": 0.065
+          "accProfit": 0.0762,
+          "varietyAccProfit": 0.0762
         },
         {
           "fund": {
@@ -183,8 +183,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.8207",
-            "navDate": "2026-12-29",
+            "nav": "0.8211",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "投顾策略单只基金所有客户持有份额总和，不得超过该基金总份额20%，指数基金不得超过30%。该品种即将达到该限制，因此暂时不支持自主买入。"
@@ -195,16 +195,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 3,
-          "nav": 0.8207,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.002,
+          "nav": 0.8211,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0005,
           "planUnit": 7,
           "strategyType": "LONG",
           "unitValue": 0.9923,
-          "percent": 0.028,
+          "percent": 0.0279,
           "isCash": false,
-          "accProfit": 0.0542,
-          "varietyAccProfit": 0.0542
+          "accProfit": 0.0545,
+          "varietyAccProfit": 0.0545
         },
         {
           "fund": {
@@ -215,8 +215,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.5769",
-            "navDate": "2026-12-29",
+            "nav": "0.5771",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "该品种属于短期波段交易，买卖频率较高，如果不能及时跟车买入、卖出，可能会由于持仓不足7天而缴纳惩罚性赎回费，为了避免产生这类损失，不支持自主买入。"
@@ -227,16 +227,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 51,
-          "nav": 0.5769,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
+          "nav": 0.5771,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0003,
           "planUnit": 4,
           "strategyType": "GRID",
           "unitValue": 0.707,
-          "percent": 0.0278,
+          "percent": 0.0277,
           "isCash": false,
-          "accProfit": -0.0872,
-          "varietyAccProfit": -0.0872
+          "accProfit": -0.087,
+          "varietyAccProfit": -0.087
         },
         {
           "fund": {
@@ -247,8 +247,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1221",
-            "navDate": "2026-12-29",
+            "nav": "1.1337",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -259,16 +259,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 151,
-          "nav": 1.1221,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0037,
+          "nav": 1.1337,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0103,
           "planUnit": 3,
           "strategyType": "LONG",
           "unitValue": 1.0275,
-          "percent": 0.0253,
+          "percent": 0.0254,
           "isCash": false,
-          "accProfit": 0.0921,
-          "varietyAccProfit": 0.0921
+          "accProfit": 0.1034,
+          "varietyAccProfit": 0.1034
         },
         {
           "fund": {
@@ -279,8 +279,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.8420",
-            "navDate": "2026-12-29",
+            "nav": "1.8330",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "投顾策略单只基金所有客户持有份额总和，不得超过该基金总份额20%，指数基金不得超过30%。该品种即将达到该限制，因此暂时不支持自主买入。"
@@ -291,16 +291,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 35,
-          "nav": 1.842,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0121,
+          "nav": 1.833,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0049,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 2.3649,
-          "percent": 0.0211,
+          "percent": 0.0209,
           "isCash": false,
-          "accProfit": -0.2211,
-          "varietyAccProfit": -0.2211
+          "accProfit": -0.2249,
+          "varietyAccProfit": -0.2249
         },
         {
           "fund": {
@@ -311,8 +311,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "2.0100",
-            "navDate": "2026-12-29",
+            "nav": "2.0280",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -323,16 +323,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 39,
-          "nav": 2.01,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0045,
+          "nav": 2.028,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.009,
           "planUnit": 3,
           "strategyType": "LONG",
           "unitValue": 2.2558,
-          "percent": 0.0194,
+          "percent": 0.0195,
           "isCash": false,
-          "accProfit": -0.089,
-          "varietyAccProfit": -0.089
+          "accProfit": -0.081,
+          "varietyAccProfit": -0.081
         },
         {
           "fund": {
@@ -343,8 +343,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.9400",
-            "navDate": "2026-12-29",
+            "nav": "1.9570",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "该品种属于短期波段交易，买卖频率较高，如果不能及时跟车买入、卖出，可能会由于持仓不足7天而缴纳惩罚性赎回费，为了避免产生这类损失，不支持自主买入。"
@@ -355,16 +355,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 55,
-          "nav": 1.94,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0047,
+          "nav": 1.957,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0088,
           "planUnit": 3,
           "strategyType": "GRID",
           "unitValue": 2.2771,
-          "percent": 0.0193,
+          "percent": 0.0194,
           "isCash": false,
-          "accProfit": -0.0941,
-          "varietyAccProfit": -0.0941
+          "accProfit": -0.0864,
+          "varietyAccProfit": -0.0864
         },
         {
           "fund": {
@@ -375,8 +375,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.5833",
-            "navDate": "2026-12-29",
+            "nav": "0.5835",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -387,16 +387,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 53,
-          "nav": 0.5833,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
+          "nav": 0.5835,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0003,
           "planUnit": 3,
           "strategyType": "LONG",
           "unitValue": 0.7242,
-          "percent": 0.0169,
+          "percent": 0.0168,
           "isCash": false,
-          "accProfit": -0.1946,
-          "varietyAccProfit": -0.1946
+          "accProfit": -0.1943,
+          "varietyAccProfit": -0.1943
         },
         {
           "fund": {
@@ -407,8 +407,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2502",
-            "navDate": "2026-12-29",
+            "nav": "1.2649",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -419,16 +419,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 175,
-          "nav": 1.2502,
-          "navDate": 1798473600000,
-          "dailyReturn": -0.0004,
+          "nav": 1.2649,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0118,
           "planUnit": 2,
           "strategyType": "LONG",
           "unitValue": 1.176,
-          "percent": 0.0164,
+          "percent": 0.0165,
           "isCash": false,
-          "accProfit": 0.0631,
-          "varietyAccProfit": 0.0631
+          "accProfit": 0.0756,
+          "varietyAccProfit": 0.0756
         },
         {
           "fund": {
@@ -439,8 +439,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.5158",
-            "navDate": "2026-12-29",
+            "nav": "1.5300",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -451,48 +451,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 8,
-          "nav": 1.5158,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.003,
+          "nav": 1.53,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0094,
           "planUnit": 2,
           "strategyType": "LONG",
           "unitValue": 1.3102,
-          "percent": 0.014,
+          "percent": 0.0141,
           "isCash": false,
-          "accProfit": 0.5568,
-          "varietyAccProfit": 0.5568
-        },
-        {
-          "fund": {
-            "fundCode": "001052",
-            "fundName": "华夏中证500ETF联接A",
-            "fundInvestType": "1",
-            "isQdii": false,
-            "canBuy": true,
-            "canRedeem": true,
-            "onSale": true,
-            "nav": "0.7794",
-            "navDate": "2026-12-29",
-            "personalHighestBuyAmount": "125000000.00",
-            "isTShare": false,
-            "cannotBuyReason": null
-          },
-          "shareType": "A",
-          "variety": "中证500",
-          "varietyCode": "LWV008",
-          "inVarietyTable": true,
-          "buyPriority": 1,
-          "varietyId": 7,
-          "nav": 0.7794,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
-          "planUnit": 2,
-          "strategyType": "LONG",
-          "unitValue": 0.6665,
-          "percent": 0.0125,
-          "isCash": false,
-          "accProfit": 0.5316,
-          "varietyAccProfit": 0.5316
+          "accProfit": 0.5684,
+          "varietyAccProfit": 0.5684
         },
         {
           "fund": {
@@ -503,8 +471,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.0360",
-            "navDate": "2026-12-29",
+            "nav": "1.0500",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -515,16 +483,48 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 2,
-          "nav": 1.036,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0028,
+          "nav": 1.05,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0135,
           "planUnit": 2,
           "strategyType": "LONG",
           "unitValue": 0.81,
-          "percent": 0.0122,
+          "percent": 0.0124,
           "isCash": false,
-          "accProfit": 0.6099,
-          "varietyAccProfit": 0.6099
+          "accProfit": 0.6142,
+          "varietyAccProfit": 0.6142
+        },
+        {
+          "fund": {
+            "fundCode": "001052",
+            "fundName": "华夏中证500ETF联接A",
+            "fundInvestType": "1",
+            "isQdii": false,
+            "canBuy": true,
+            "canRedeem": true,
+            "onSale": true,
+            "nav": "0.7791",
+            "navDate": "2026-12-30",
+            "personalHighestBuyAmount": "125000000.00",
+            "isTShare": false,
+            "cannotBuyReason": null
+          },
+          "shareType": "A",
+          "variety": "中证500",
+          "varietyCode": "LWV008",
+          "inVarietyTable": true,
+          "buyPriority": 1,
+          "varietyId": 7,
+          "nav": 0.7791,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0004,
+          "planUnit": 2,
+          "strategyType": "LONG",
+          "unitValue": 0.6665,
+          "percent": 0.0124,
+          "isCash": false,
+          "accProfit": 0.5315,
+          "varietyAccProfit": 0.5315
         },
         {
           "fund": {
@@ -536,7 +536,7 @@
             "canRedeem": true,
             "onSale": true,
             "nav": "2.1140",
-            "navDate": "2026-12-29",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -548,8 +548,8 @@
           "buyPriority": 1,
           "varietyId": 26,
           "nav": 2.114,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
+          "navDate": 1798560000000,
+          "dailyReturn": 0,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 1.375,
@@ -567,8 +567,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.9829",
-            "navDate": "2026-12-29",
+            "nav": "2.0028",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -579,16 +579,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 133,
-          "nav": 1.9829,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0035,
+          "nav": 2.0028,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.01,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 2.1857,
           "percent": 0.0079,
           "isCash": false,
-          "accProfit": 0.0104,
-          "varietyAccProfit": 0.0104
+          "accProfit": 0.0156,
+          "varietyAccProfit": 0.0156
         },
         {
           "fund": {
@@ -599,8 +599,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "3.1020",
-            "navDate": "2026-12-29",
+            "nav": "3.1510",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -611,16 +611,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 29,
-          "nav": 3.102,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0029,
+          "nav": 3.151,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0158,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 3.1257,
-          "percent": 0.0077,
+          "percent": 0.0078,
           "isCash": false,
-          "accProfit": 0.5984,
-          "varietyAccProfit": 0.5984
+          "accProfit": 0.614,
+          "varietyAccProfit": 0.614
         },
         {
           "fund": {
@@ -631,8 +631,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.4749",
-            "navDate": "2026-12-29",
+            "nav": "1.4887",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "该品种属于短期波段交易，买卖频率较高，如果不能及时跟车买入、卖出，可能会由于持仓不足7天而缴纳惩罚性赎回费，为了避免产生这类损失，不支持自主买入。"
@@ -643,16 +643,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 61,
-          "nav": 1.4749,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.003,
+          "nav": 1.4887,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0094,
           "planUnit": 1,
           "strategyType": "GRID",
           "unitValue": 1.4686,
           "percent": 0.0077,
           "isCash": false,
-          "accProfit": 0.1651,
-          "varietyAccProfit": 0.1651
+          "accProfit": 0.1745,
+          "varietyAccProfit": 0.1745
         },
         {
           "fund": {
@@ -663,8 +663,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "2.8624",
-            "navDate": "2026-12-29",
+            "nav": "2.8623",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -675,9 +675,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 14,
-          "nav": 2.8624,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0016,
+          "nav": 2.8623,
+          "navDate": 1798560000000,
+          "dailyReturn": 0,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 2.5042,
@@ -695,8 +695,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "2.2790",
-            "navDate": "2026-12-29",
+            "nav": "2.2570",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -707,16 +707,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 47,
-          "nav": 2.279,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0057,
+          "nav": 2.257,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0097,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 2.9264,
-          "percent": 0.0054,
+          "percent": 0.0053,
           "isCash": false,
-          "accProfit": 0.0812,
-          "varietyAccProfit": 0.0812
+          "accProfit": 0.0737,
+          "varietyAccProfit": 0.0737
         },
         {
           "fund": {
@@ -727,8 +727,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.6806",
-            "navDate": "2026-12-29",
+            "nav": "0.6887",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -739,9 +739,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 5,
-          "nav": 0.6806,
-          "navDate": 1798473600000,
-          "dailyReturn": -0.0149,
+          "nav": 0.6887,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0119,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -759,8 +759,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "2.3232",
-            "navDate": "2026-12-29",
+            "nav": "2.3191",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -771,9 +771,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 16,
-          "nav": 2.3232,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0022,
+          "nav": 2.3191,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0018,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -791,8 +791,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1986",
-            "navDate": "2026-12-29",
+            "nav": "1.1964",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -803,9 +803,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 17,
-          "nav": 1.1986,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.003,
+          "nav": 1.1964,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0018,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -823,8 +823,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1218",
-            "navDate": "2026-12-29",
+            "nav": "1.1201",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -835,9 +835,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 21,
-          "nav": 1.1218,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0002,
+          "nav": 1.1201,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0015,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -855,8 +855,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.7282",
-            "navDate": "2026-12-29",
+            "nav": "0.7260",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -867,9 +867,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 22,
-          "nav": 0.7282,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0023,
+          "nav": 0.726,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.003,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -887,8 +887,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2712",
-            "navDate": "2026-12-29",
+            "nav": "1.2821",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -899,9 +899,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 25,
-          "nav": 1.2712,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0051,
+          "nav": 1.2821,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0086,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -919,8 +919,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.3813",
-            "navDate": "2026-12-29",
+            "nav": "1.3764",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -931,9 +931,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 36,
-          "nav": 1.3813,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0093,
+          "nav": 1.3764,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0035,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -951,8 +951,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "5.0070",
-            "navDate": "2026-12-29",
+            "nav": "4.9940",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -963,9 +963,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 43,
-          "nav": 5.007,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0093,
+          "nav": 4.994,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0026,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -983,8 +983,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2124",
-            "navDate": "2026-12-29",
+            "nav": "1.2117",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "该品种属于短期波段交易，买卖频率较高，如果不能及时跟车买入、卖出，可能会由于持仓不足7天而缴纳惩罚性赎回费，为了避免产生这类损失，不支持自主买入。"
@@ -995,9 +995,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 27,
-          "nav": 1.2124,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0006,
+          "nav": 1.2117,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0006,
           "planUnit": 0,
           "strategyType": "GRID",
           "unitValue": null,
@@ -1015,8 +1015,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1431",
-            "navDate": "2026-12-29",
+            "nav": "1.1587",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1027,9 +1027,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 187,
-          "nav": 1.1431,
-          "navDate": 1798473600000,
-          "dailyReturn": -0.0001,
+          "nav": 1.1587,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0136,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1046,7 +1046,7 @@
       "unit": 30,
       "profitRate": null,
       "accProfitRate": null,
-      "percent": 0.2295,
+      "percent": 0.2291,
       "isCash": true,
       "compList": [
         {
@@ -1055,7 +1055,7 @@
           "planUnit": 30,
           "isCash": true,
           "accProfit": 0.3468,
-          "percent": 0.2295
+          "percent": 0.2291
         }
       ]
     },
@@ -1064,8 +1064,8 @@
       "classCode": "CHINA_BOND",
       "unit": 18,
       "profitRate": null,
-      "accProfitRate": 0.3328,
-      "percent": 0.1317,
+      "accProfitRate": 0.3364,
+      "percent": 0.1314,
       "isCash": false,
       "compList": [
         {
@@ -1077,8 +1077,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.0154",
-            "navDate": "2026-12-29",
+            "nav": "1.0155",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1089,16 +1089,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 163,
-          "nav": 1.0154,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0004,
+          "nav": 1.0155,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0001,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 1.0032,
-          "percent": 0.0312,
+          "percent": 0.0311,
           "isCash": false,
-          "accProfit": 0.0121,
-          "varietyAccProfit": 0.0121
+          "accProfit": 0.0122,
+          "varietyAccProfit": 0.0122
         },
         {
           "fund": {
@@ -1109,8 +1109,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.5760",
-            "navDate": "2026-12-29",
+            "nav": "1.5790",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": "50000000.00",
             "isTShare": false,
             "cannotBuyReason": null
@@ -1121,16 +1121,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 211,
-          "nav": 1.576,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0032,
+          "nav": 1.579,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0019,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 1.597,
-          "percent": 0.03,
+          "percent": 0.0299,
           "isCash": false,
-          "accProfit": -0.0131,
-          "varietyAccProfit": -0.0131
+          "accProfit": -0.0112,
+          "varietyAccProfit": -0.0112
         },
         {
           "fund": {
@@ -1141,8 +1141,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.9547",
-            "navDate": "2026-12-29",
+            "nav": "0.9617",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1153,16 +1153,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 24,
-          "nav": 0.9547,
-          "navDate": 1798473600000,
-          "dailyReturn": -0.0003,
+          "nav": 0.9617,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0073,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 0.6284,
-          "percent": 0.029,
+          "percent": 0.0291,
           "isCash": false,
-          "accProfit": 0.5456,
-          "varietyAccProfit": 0.5456
+          "accProfit": 0.5546,
+          "varietyAccProfit": 0.5546
         },
         {
           "fund": {
@@ -1173,8 +1173,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.9433",
-            "navDate": "2026-12-29",
+            "nav": "1.9485",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1185,16 +1185,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 31,
-          "nav": 1.9433,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0019,
+          "nav": 1.9485,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0027,
           "planUnit": 3,
           "strategyType": "LONG",
           "unitValue": 1.4859,
-          "percent": 0.0183,
+          "percent": 0.0182,
           "isCash": false,
-          "accProfit": 0.3104,
-          "varietyAccProfit": 0.3104
+          "accProfit": 0.3123,
+          "varietyAccProfit": 0.3123
         },
         {
           "fund": {
@@ -1205,8 +1205,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.4144",
-            "navDate": "2026-12-29",
+            "nav": "1.4131",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1217,48 +1217,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 12,
-          "nav": 1.4144,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0018,
+          "nav": 1.4131,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0009,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 1.1418,
           "percent": 0.008,
           "isCash": false,
-          "accProfit": 0.1465,
-          "varietyAccProfit": 0.1465
-        },
-        {
-          "fund": {
-            "fundCode": "006484",
-            "fundName": "广发中债1-3年国开债A",
-            "fundInvestType": "2",
-            "isQdii": false,
-            "canBuy": true,
-            "canRedeem": true,
-            "onSale": true,
-            "nav": "1.0663",
-            "navDate": "2026-12-29",
-            "personalHighestBuyAmount": null,
-            "isTShare": false,
-            "cannotBuyReason": null
-          },
-          "shareType": "A",
-          "variety": "广发1-3年国开债",
-          "varietyCode": "LWV057",
-          "inVarietyTable": true,
-          "buyPriority": 1,
-          "varietyId": 109,
-          "nav": 1.0663,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
-          "planUnit": 1,
-          "strategyType": "LONG",
-          "unitValue": 1.0364,
-          "percent": 0.0076,
-          "isCash": false,
-          "accProfit": 0.0288,
-          "varietyAccProfit": 0.0288
+          "accProfit": 0.1463,
+          "varietyAccProfit": 0.1463
         },
         {
           "fund": {
@@ -1269,8 +1237,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1788",
-            "navDate": "2026-12-29",
+            "nav": "1.1836",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1281,16 +1249,48 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 145,
-          "nav": 1.1788,
-          "navDate": 1798473600000,
-          "dailyReturn": -0.0014,
+          "nav": 1.1836,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0041,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 1.2064,
           "percent": 0.0076,
           "isCash": false,
-          "accProfit": -0.0228,
-          "varietyAccProfit": -0.0228
+          "accProfit": -0.0189,
+          "varietyAccProfit": -0.0189
+        },
+        {
+          "fund": {
+            "fundCode": "006484",
+            "fundName": "广发中债1-3年国开债A",
+            "fundInvestType": "2",
+            "isQdii": false,
+            "canBuy": true,
+            "canRedeem": true,
+            "onSale": true,
+            "nav": "1.0665",
+            "navDate": "2026-12-30",
+            "personalHighestBuyAmount": null,
+            "isTShare": false,
+            "cannotBuyReason": null
+          },
+          "shareType": "A",
+          "variety": "广发1-3年国开债",
+          "varietyCode": "LWV057",
+          "inVarietyTable": true,
+          "buyPriority": 1,
+          "varietyId": 109,
+          "nav": 1.0665,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0002,
+          "planUnit": 1,
+          "strategyType": "LONG",
+          "unitValue": 1.0364,
+          "percent": 0.0075,
+          "isCash": false,
+          "accProfit": 0.029,
+          "varietyAccProfit": 0.029
         },
         {
           "fund": {
@@ -1301,8 +1301,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1360",
-            "navDate": "2026-12-29",
+            "nav": "1.1363",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1313,9 +1313,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 11,
-          "nav": 1.136,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0011,
+          "nav": 1.1363,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0003,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1333,8 +1333,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2459",
-            "navDate": "2026-12-29",
+            "nav": "1.2463",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": "12000000.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1345,9 +1345,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 20,
-          "nav": 1.2459,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0005,
+          "nav": 1.2463,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0003,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1365,8 +1365,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.6212",
-            "navDate": "2026-12-29",
+            "nav": "1.6329",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1377,9 +1377,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 30,
-          "nav": 1.6212,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0027,
+          "nav": 1.6329,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0072,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1397,8 +1397,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.0789",
-            "navDate": "2026-12-29",
+            "nav": "1.0790",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1409,9 +1409,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 33,
-          "nav": 1.0789,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0003,
+          "nav": 1.079,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0001,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1429,8 +1429,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2655",
-            "navDate": "2026-12-29",
+            "nav": "1.2656",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1441,9 +1441,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 34,
-          "nav": 1.2655,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0009,
+          "nav": 1.2656,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0001,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1459,8 +1459,8 @@
       "classCode": "OVERSEA_STOCK_EMERGING",
       "unit": 18,
       "profitRate": null,
-      "accProfitRate": 0.1378,
-      "percent": 0.0936,
+      "accProfitRate": 0.1402,
+      "percent": 0.0935,
       "isCash": false,
       "compList": [
         {
@@ -1469,14 +1469,14 @@
             "fundName": "华夏恒生ETF联接A",
             "fundInvestType": "1",
             "isQdii": true,
-            "canBuy": true,
-            "canRedeem": true,
+            "canBuy": false,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "1.3301",
-            "navDate": "2026-12-29",
+            "nav": "1.3426",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
-            "cannotBuyReason": null
+            "cannotBuyReason": "QDII基金品种，会因海外节假日休市暂停申购；其他品种，会因基金份额定期折算而暂停申购。若有疑问，您可以关注“且慢管家”公众号，咨询客服。"
           },
           "shareType": "A",
           "variety": "恒生指数",
@@ -1484,16 +1484,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 1,
-          "nav": 1.3301,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0046,
+          "nav": 1.3426,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0094,
           "planUnit": 7,
           "strategyType": "LONG",
           "unitValue": 1.254,
-          "percent": 0.0421,
+          "percent": 0.0423,
           "isCash": false,
-          "accProfit": 0.3161,
-          "varietyAccProfit": 0.3161
+          "accProfit": 0.3217,
+          "varietyAccProfit": 0.3217
         },
         {
           "fund": {
@@ -1501,14 +1501,14 @@
             "fundName": "易方达中证海外联接人民币A",
             "fundInvestType": "1",
             "isQdii": true,
-            "canBuy": true,
-            "canRedeem": true,
+            "canBuy": false,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "0.6990",
-            "navDate": "2026-12-28",
+            "nav": "0.6944",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": null,
             "isTShare": false,
-            "cannotBuyReason": null
+            "cannotBuyReason": "QDII基金品种，会因海外节假日休市暂停申购；其他品种，会因基金份额定期折算而暂停申购。若有疑问，您可以关注“且慢管家”公众号，咨询客服。"
           },
           "shareType": "A",
           "variety": "易方达中概互联",
@@ -1516,16 +1516,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 40,
-          "nav": 0.699,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0222,
+          "nav": 0.6944,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0066,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 0.8702,
-          "percent": 0.0238,
+          "percent": 0.0236,
           "isCash": false,
-          "accProfit": -0.1967,
-          "varietyAccProfit": -0.1967
+          "accProfit": -0.202,
+          "varietyAccProfit": -0.202
         },
         {
           "fund": {
@@ -1536,8 +1536,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.4778",
-            "navDate": "2026-12-29",
+            "nav": "0.4792",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1548,16 +1548,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 41,
-          "nav": 0.4778,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0046,
+          "nav": 0.4792,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0029,
           "planUnit": 3,
           "strategyType": "LONG",
           "unitValue": 0.72,
           "percent": 0.015,
           "isCash": false,
-          "accProfit": -0.072,
-          "varietyAccProfit": -0.072
+          "accProfit": -0.0707,
+          "varietyAccProfit": -0.0707
         },
         {
           "fund": {
@@ -1568,8 +1568,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.7834",
-            "navDate": "2026-12-28",
+            "nav": "0.7818",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": null
@@ -1580,16 +1580,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 28,
-          "nav": 0.7834,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0237,
+          "nav": 0.7818,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.002,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 1.5822,
-          "percent": 0.0127,
+          "percent": 0.0126,
           "isCash": false,
-          "accProfit": -0.1585,
-          "varietyAccProfit": -0.1585
+          "accProfit": -0.1595,
+          "varietyAccProfit": -0.1595
         },
         {
           "fund": {
@@ -1598,10 +1598,10 @@
             "fundInvestType": "1",
             "isQdii": true,
             "canBuy": false,
-            "canRedeem": true,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "0.8452",
-            "navDate": "2026-12-29",
+            "nav": "0.8481",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1612,9 +1612,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 44,
-          "nav": 0.8452,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0099,
+          "nav": 0.8481,
+          "navDate": 1798560000000,
+          "dailyReturn": 0.0034,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1630,8 +1630,8 @@
       "classCode": "OVERSEA_BOND",
       "unit": 7,
       "profitRate": null,
-      "accProfitRate": 0.0113,
-      "percent": 0.0511,
+      "accProfitRate": 0.0094,
+      "percent": 0.0509,
       "isCash": false,
       "compList": [
         {
@@ -1643,8 +1643,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2449",
-            "navDate": "2026-12-28",
+            "nav": "1.2421",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "100.00",
             "isTShare": false,
             "cannotBuyReason": null
@@ -1655,16 +1655,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 91,
-          "nav": 1.2449,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0007,
+          "nav": 1.2421,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0022,
           "planUnit": 4,
           "strategyType": "LONG",
           "unitValue": 1.2594,
-          "percent": 0.0298,
+          "percent": 0.0296,
           "isCash": false,
-          "accProfit": -0.0115,
-          "varietyAccProfit": -0.0115
+          "accProfit": -0.0138,
+          "varietyAccProfit": -0.0138
         },
         {
           "fund": {
@@ -1675,8 +1675,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.0158",
-            "navDate": "2026-12-28",
+            "nav": "1.0145",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "5000000.00",
             "isTShare": false,
             "cannotBuyReason": null
@@ -1687,16 +1687,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 79,
-          "nav": 1.0158,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0007,
+          "nav": 1.0145,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0013,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 1.0548,
           "percent": 0.0071,
           "isCash": false,
-          "accProfit": -0.037,
-          "varietyAccProfit": -0.037
+          "accProfit": -0.0382,
+          "varietyAccProfit": -0.0382
         },
         {
           "fund": {
@@ -1707,8 +1707,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.2341",
-            "navDate": "2026-12-28",
+            "nav": "1.2314",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "100.00",
             "isTShare": false,
             "cannotBuyReason": null
@@ -1719,16 +1719,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 85,
-          "nav": 1.2341,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0006,
+          "nav": 1.2314,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0022,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 1.2463,
           "percent": 0.0071,
           "isCash": false,
-          "accProfit": -0.0098,
-          "varietyAccProfit": -0.0098
+          "accProfit": -0.012,
+          "varietyAccProfit": -0.012
         },
         {
           "fund": {
@@ -1739,8 +1739,8 @@
             "canBuy": true,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.1833",
-            "navDate": "2026-12-28",
+            "nav": "1.1818",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "300000.00",
             "isTShare": false,
             "cannotBuyReason": null
@@ -1751,16 +1751,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 103,
-          "nav": 1.1833,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0006,
+          "nav": 1.1818,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0013,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 1.2269,
           "percent": 0.0071,
           "isCash": false,
-          "accProfit": -0.0355,
-          "varietyAccProfit": -0.0355
+          "accProfit": -0.0367,
+          "varietyAccProfit": -0.0367
         },
         {
           "fund": {
@@ -1769,10 +1769,10 @@
             "fundInvestType": "2",
             "isQdii": true,
             "canBuy": false,
-            "canRedeem": true,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "1.3685",
-            "navDate": "2026-12-28",
+            "nav": "1.3656",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "100000.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1783,9 +1783,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 18,
-          "nav": 1.3685,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0001,
+          "nav": 1.3656,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0021,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1801,8 +1801,8 @@
       "classCode": "OVERSEA_STOCK_MATURE",
       "unit": 3,
       "profitRate": null,
-      "accProfitRate": 0.613,
-      "percent": 0.0298,
+      "accProfitRate": 0.6116,
+      "percent": 0.0296,
       "isCash": false,
       "compList": [
         {
@@ -1811,14 +1811,14 @@
             "fundName": "广发全球医疗保健(QDII)(人民币)A",
             "fundInvestType": "1",
             "isQdii": true,
-            "canBuy": true,
-            "canRedeem": true,
+            "canBuy": false,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "2.7400",
-            "navDate": "2026-12-28",
+            "nav": "2.7360",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "100.00",
             "isTShare": false,
-            "cannotBuyReason": null
+            "cannotBuyReason": "QDII基金品种，会因海外节假日休市暂停申购；其他品种，会因基金份额定期折算而暂停申购。若有疑问，您可以关注“且慢管家”公众号，咨询客服。"
           },
           "shareType": "A",
           "variety": "全球医疗保健",
@@ -1826,16 +1826,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 73,
-          "nav": 2.74,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0007,
+          "nav": 2.736,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0015,
           "planUnit": 2,
           "strategyType": "LONG",
           "unitValue": 2.2706,
-          "percent": 0.0176,
+          "percent": 0.0175,
           "isCash": false,
-          "accProfit": 0.2067,
-          "varietyAccProfit": 0.2067
+          "accProfit": 0.205,
+          "varietyAccProfit": 0.205
         },
         {
           "fund": {
@@ -1846,8 +1846,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "5.3679",
-            "navDate": "2026-12-28",
+            "nav": "5.3490",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "100.00",
             "isTShare": false,
             "cannotBuyReason": "QDII基金品种，会因海外节假日休市暂停申购；其他品种，会因基金份额定期折算而暂停申购。若有疑问，您可以关注“且慢管家”公众号，咨询客服。"
@@ -1858,16 +1858,16 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 32,
-          "nav": 5.3679,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0012,
+          "nav": 5.349,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0035,
           "planUnit": 1,
           "strategyType": "LONG",
           "unitValue": 3.1127,
-          "percent": 0.0122,
+          "percent": 0.0121,
           "isCash": false,
-          "accProfit": 0.5989,
-          "varietyAccProfit": 0.5989
+          "accProfit": 0.5957,
+          "varietyAccProfit": 0.5957
         },
         {
           "fund": {
@@ -1876,10 +1876,10 @@
             "fundInvestType": "1",
             "isQdii": true,
             "canBuy": false,
-            "canRedeem": true,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "1.8908",
-            "navDate": "2026-12-28",
+            "nav": "1.8884",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "1000.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1890,9 +1890,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 9,
-          "nav": 1.8908,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0052,
+          "nav": 1.8884,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0013,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1910,8 +1910,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "1.7670",
-            "navDate": "2026-12-28",
+            "nav": "1.7690",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "10.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1922,9 +1922,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 45,
-          "nav": 1.767,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0095,
+          "nav": 1.769,
+          "navDate": 1798473600000,
+          "dailyReturn": 0.0011,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1942,8 +1942,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "7.6098",
-            "navDate": "2026-12-28",
+            "nav": "7.5619",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "5.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1954,9 +1954,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 49,
-          "nav": 7.6098,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0027,
+          "nav": 7.5619,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.0063,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -1985,8 +1985,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "2.1524",
-            "navDate": "2026-12-28",
+            "nav": "2.1771",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "2.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -1997,9 +1997,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 6,
-          "nav": 2.1524,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0032,
+          "nav": 2.1771,
+          "navDate": 1798473600000,
+          "dailyReturn": 0.0115,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -2017,8 +2017,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "0.8612",
-            "navDate": "2026-12-28",
+            "nav": "0.8737",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "10.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -2029,9 +2029,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 13,
-          "nav": 0.8612,
-          "navDate": 1798387200000,
-          "dailyReturn": -0.0028,
+          "nav": 0.8737,
+          "navDate": 1798473600000,
+          "dailyReturn": 0.0145,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -2047,10 +2047,10 @@
             "fundInvestType": "8",
             "isQdii": true,
             "canBuy": false,
-            "canRedeem": true,
+            "canRedeem": false,
             "onSale": true,
-            "nav": "1.9051",
-            "navDate": "2026-12-28",
+            "nav": "1.8899",
+            "navDate": "2026-12-29",
             "personalHighestBuyAmount": "1.00",
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -2061,9 +2061,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 15,
-          "nav": 1.9051,
-          "navDate": 1798387200000,
-          "dailyReturn": 0.0008,
+          "nav": 1.8899,
+          "navDate": 1798473600000,
+          "dailyReturn": -0.008,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -2092,8 +2092,8 @@
             "canBuy": false,
             "canRedeem": true,
             "onSale": true,
-            "nav": "2.6880",
-            "navDate": "2026-12-29",
+            "nav": "2.6428",
+            "navDate": "2026-12-30",
             "personalHighestBuyAmount": null,
             "isTShare": false,
             "cannotBuyReason": "主理人已清仓该品种，该品种价格暂时不符合长赢计划买入条件，自主买入具有很大的收益不确定性，因此暂时不支持自主买入。"
@@ -2104,9 +2104,9 @@
           "inVarietyTable": true,
           "buyPriority": 1,
           "varietyId": 19,
-          "nav": 2.688,
-          "navDate": 1798473600000,
-          "dailyReturn": 0.0033,
+          "nav": 2.6428,
+          "navDate": 1798560000000,
+          "dailyReturn": -0.0168,
           "planUnit": 0,
           "strategyType": "LONG",
           "unitValue": null,
@@ -2186,19 +2186,19 @@
   "risk5Level": 4,
   "risk5LevelName": "中高风险",
   "investedUnit": 120,
-  "annualCompoundedReturn": 0.0429,
-  "nav": 1.6219,
-  "navDate": 1798473600000,
-  "dailyReturn": 0.0015,
-  "fromSetupReturn": 0.6219,
+  "annualCompoundedReturn": 0.0432,
+  "nav": 1.6275,
+  "navDate": 1798560000000,
+  "dailyReturn": 0.0038,
+  "fromSetupReturn": 0.6275,
   "maxDrawdown": 0.1979,
   "volatility": 0.1101,
-  "sharpe": 0.2537,
+  "sharpe": 0.2564,
   "adjustedCount": 276,
   "joinedCount": 444809,
-  "activeCount": 125669,
-  "investedACR": 0.0502,
-  "investedACRDate": 1798473600000,
+  "activeCount": 125603,
+  "investedACR": 0.0506,
+  "investedACRDate": 1798560000000,
   "navBenchMarks": [
     {
       "code": "hs300",
@@ -2211,46 +2211,46 @@
   ],
   "prodSummaries": [
     {
-      "id": "SUMMARY000071-V20260529",
+      "id": "SUMMARY000071-V20261231",
       "fundCode": "000071",
       "name": "华夏恒生ETF联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_000071_FA010080_20260004_000071_20260529_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_000071_FA010080_20260005_000071_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY003376-V20261130",
+      "id": "SUMMARY003376-V20261231",
       "fundCode": "003376",
       "name": "广发中债7-10年国开债指数A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_003376_FA010080_20260008_003376_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_003376_FA010080_20260012_003376_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY001051-V20260529",
+      "id": "SUMMARY001051-V20261231",
       "fundCode": "001051",
       "name": "华夏上证50ETF联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_001051_FA010080_20260001_001051_20260529_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_001051_FA010080_20260005_001051_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY000968-V20261130",
+      "id": "SUMMARY000968-V20261231",
       "fundCode": "000968",
       "name": "广发养老指数A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_000968_FA010080_20260005_000968_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_000968_FA010080_20260006_000968_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY100032-V20261203",
+      "id": "SUMMARY100032-V20261231",
       "fundCode": "100032",
       "name": "富国中证红利指数增强A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100032_FA010070_20260020_100032_20261203_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100032_FA010070_20260025_100032_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY001052-V20260529",
+      "id": "SUMMARY001052-V20261231",
       "fundCode": "001052",
       "name": "华夏中证500ETF联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_001052_FA010080_20260001_001052_20260529_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_001052_FA010080_20260005_001052_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY001180-V20261208",
+      "id": "SUMMARY001180-V20261231",
       "fundCode": "001180",
       "name": "广发医药卫生联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_001180_FA010080_20260008_001180_20261208_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_001180_FA010080_20260012_001180_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY000478-V20260626",
@@ -2259,10 +2259,10 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50500000_000478_FA010080_20260002_000478_20260626_090000_01.pdf"
     },
     {
-      "id": "SUMMARY100038-V20261203",
+      "id": "SUMMARY100038-V20261231",
       "fundCode": "100038",
       "name": "富国沪深300指数增强A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100038_FA010070_20260017_100038_20261203_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100038_FA010070_20260022_100038_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY340001-V20260612",
@@ -2271,10 +2271,10 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50310000_340001_FA010080_20260001_340001_20260612_090000_01.pdf"
     },
     {
-      "id": "SUMMARY161017-V20261203",
+      "id": "SUMMARY161017-V20261231",
       "fundCode": "161017",
       "name": "富国中证500指数增强A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_161017_FA010070_20260017_161017_20261203_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_161017_FA010070_20260022_161017_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY164906-V20261120",
@@ -2307,10 +2307,10 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50430000_012348_FA010080_20260486_012348_20260626_090000_01.pdf"
     },
     {
-      "id": "SUMMARY519915-V20261203",
+      "id": "SUMMARY519915-V20261231",
       "fundCode": "519915",
       "name": "富国消费主题混合A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_519915_FA010070_20260018_519915_20261203_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_519915_FA010070_20260022_519915_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY002708-V20261130",
@@ -2331,10 +2331,10 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50130000_000727_FA010080_20260005_000727_20261230_023000_01.pdf"
     },
     {
-      "id": "SUMMARY000051-V20260529",
+      "id": "SUMMARY000051-V20261231",
       "fundCode": "000051",
       "name": "华夏沪深300ETF联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_000051_FA010080_20260002_000051_20260529_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_000051_FA010080_20260005_000051_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY012323-V20260911",
@@ -2349,40 +2349,40 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50220000_162412_FA010080_20260562_162412_20260911_163923_01.pdf"
     },
     {
-      "id": "SUMMARY011309-V20261203",
+      "id": "SUMMARY011309-V20261231",
       "fundCode": "011309",
       "name": "富国消费主题混合C-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_519915_FA010070_20260019_011309_20261203_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_519915_FA010070_20260023_011309_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY005658-V20260529",
+      "id": "SUMMARY005658-V20261231",
       "fundCode": "005658",
       "name": "华夏沪深300ETF联接C-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_000051_FA010080_20260001_005658_20260529_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50030000_000051_FA010080_20260006_005658_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY000369-V20261130",
+      "id": "SUMMARY000369-V20261231",
       "fundCode": "000369",
       "name": "广发全球医疗保健(QDII)(人民币)A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_000369_FA010080_20260006_000369_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_000369_FA010080_20260011_000369_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY004419-V20260921",
+      "id": "SUMMARY004419-V20261231",
       "fundCode": "004419",
       "name": "汇添富美元债债券人民币A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50460000_004419_FA010080_20261771_004419_20260921_000000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50460000_004419_FA010080_20263390_004419_20261231_000000_01.pdf"
     },
     {
-      "id": "SUMMARY100050-V20261130",
+      "id": "SUMMARY100050-V20261231",
       "fundCode": "100050",
       "name": "富国全球债券(QDII)人民币A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100050_FA010070_20260023_100050_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100050_FA010070_20260032_100050_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY019518-V20261130",
+      "id": "SUMMARY019518-V20261231",
       "fundCode": "019518",
       "name": "富国全球债券(QDII)人民币C-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100050_FA010070_20260025_019518_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50100000_100050_FA010070_20260034_019518_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY002286-V20261211",
@@ -2391,10 +2391,10 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50400000_002286_FA010080_20260007_002286_20261211_090000_01.pdf"
     },
     {
-      "id": "SUMMARY006484-V20261130",
+      "id": "SUMMARY006484-V20261231",
       "fundCode": "006484",
       "name": "广发中债1-3年国开债A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_006484_FA010080_20260005_006484_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_006484_FA010080_20260008_006484_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY021550-V20260626",
@@ -2403,16 +2403,16 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50050000_021550_FA010080_20260297_021550_20260626_090000_01.pdf"
     },
     {
-      "id": "SUMMARY000248-V20260807",
+      "id": "SUMMARY000248-V20261231",
       "fundCode": "000248",
       "name": "汇添富中证主要消费ETF联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50460000_000248_FA010080_20261543_000248_20260807_000000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50460000_000248_FA010080_20263506_000248_20261231_000000_01.pdf"
     },
     {
-      "id": "SUMMARY007562-V20261130",
+      "id": "SUMMARY007562-V20261231",
       "fundCode": "007562",
       "name": "景顺长城景泰纯利债券A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50290000_007562_FA010080_20261011_007562_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50290000_007562_FA010080_20261012_007562_20261231_090000_01.pdf"
     },
     {
       "id": "SUMMARY020602-V20261130",
@@ -2433,16 +2433,16 @@
       "url": "https://cdn-disclosure.yingmi.cn/CN_50110000_009051_FA010080_20260010_009051_20261130_090000_01.pdf"
     },
     {
-      "id": "SUMMARY022424-V20261130",
+      "id": "SUMMARY022424-V20261231",
       "fundCode": "022424",
       "name": "广发中证A500ETF联接A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_022424_FA010080_20260008_022424_20261130_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50300000_022424_FA010080_20260012_022424_20261231_090000_01.pdf"
     },
     {
-      "id": "SUMMARY001257-V20261203",
+      "id": "SUMMARY001257-V20261231",
       "fundCode": "001257",
       "name": "兴业收益增强债券A-产品概要",
-      "url": "https://cdn-disclosure.yingmi.cn/CN_50810000_001257_FA010080_20260007_001257_20261203_090000_01.pdf"
+      "url": "https://cdn-disclosure.yingmi.cn/CN_50810000_001257_FA010080_20260008_001257_20261231_090000_01.pdf"
     }
   ],
   "fundTypeAEvents": []
